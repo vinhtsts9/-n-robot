@@ -1,0 +1,4 @@
+venv/
+venv_robot/
+__pycache__/
+.env
